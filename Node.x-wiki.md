@@ -1,1 +1,1 @@
-# Welcome to the Node.x wiki
+Welcome to the Node.x wiki

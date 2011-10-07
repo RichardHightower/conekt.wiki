@@ -16,6 +16,12 @@ Post a message on the [node.x Google Group] (http://groups.google.com/group/node
 
 node.x requires JDK 1.7.0 or later
 
+## Which languages do you aim to support?
+
+We aim to support Ruby, Java, Groovy, JavaScript, Clojure, Python. We will also consider other languages.
+
+## 
+
 
 
 

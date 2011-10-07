@@ -1,4 +1,4 @@
-# The node.x Frequently Asked Questions (FAQ)
+# FAQ
 
 ## How is node.x licensed? 
 

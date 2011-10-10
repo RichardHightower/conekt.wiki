@@ -14,9 +14,15 @@ Internally node.x partitions your code into "contexts". These are islands of cod
 
 With node.x you get the advantages of not having to worry about concurrency without the scalability drawbacks of a traditional single reactor model.
 
-## Sharing state
+## Sharing state and sending messages
 
-Node.x allows you to share 
+For some stateless applications, contexts never need to communicate or share state. But most applications aren't stateless.
+
+Node.x provides two ways for contexts to share information:
+
+* Sending messages. You can send messages in from one context to another in a concurrency safe way. Messages will always be received on the event loop of the context that is receiving it. If you think of contexts as actors, this resembles the "actor" model.
+
+* Safe shared state.
 
 
 

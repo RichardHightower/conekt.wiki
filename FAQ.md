@@ -6,7 +6,7 @@ Node.x is licensed using the Apache Software License Version 2.0
 
 ## Who governs the project?
 
-Node.x is a VMware project. We welcome and encourage contributions from non VMware individuals and corporations.
+Node.x is a VMware project. We welcome and encourage contributions from non VMware individuals and corporations, subject to signing the appropriate CLA.
 
 ## What languages does node.x support?
 

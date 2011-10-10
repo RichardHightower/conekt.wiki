@@ -31,11 +31,17 @@ parallel or serial asychronous control flows. This will be added to in subsequen
 
 *Supported languages: Java, Ruby, Groovy*
 
-* Module manager
+* Module manager, including pull from public repo.
 * AMQP 0.9.1 client
 * Lightweight web framework, in the style of Sinatra/Express
 
 ## Node.x 0.3
+
+*Supported languages: Java, Ruby, Groovy, JavaScript*
+
+## Node.x 0.4
+
+*Supported languages: Java, Ruby, Groovy, JavaScript, Python*
 
 
 

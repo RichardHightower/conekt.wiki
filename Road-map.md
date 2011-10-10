@@ -4,9 +4,9 @@ It's very hard to know exactly what we're going to be doing too far ahead, but h
 
 ## Node.x 0.1
 
-** Status: released (10 Oct 2011) **
+*Status: released (10 Oct 2011)*
 
-** Supported languages: Java and Ruby **
+*Supported languages: Java and Ruby*
 
 * TCP clients and servers
 * SSL clients and servers
@@ -27,9 +27,9 @@ parallel or serial asychronous control flows. This will be added to in subsequen
 
 ## Node.x 0.2
 
-Status: Development in progress
+*Status: Development in progress*
 
-** Supported languages: Java, Ruby, Groovy **
+*Supported languages: Java, Ruby, Groovy*
 
 * Module manager
 * AMQP 0.9.1 client

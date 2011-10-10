@@ -2,6 +2,8 @@
 
 It's very hard to know exactly what we're going to be doing too far ahead, but here's a rough road-map. Please note that this is constantly re-factored.
 
+We aim to get a release out every 8 weeks or so. But no guarantees!
+
 ## Node.x 0.1
 
 *Status: released (10 Oct 2011)*

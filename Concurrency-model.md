@@ -22,7 +22,7 @@ Node.x provides two ways for contexts to share information:
 
 * Sending messages. You can send messages in from one context to another in a concurrency safe way. Messages will always be received on the event loop of the context that is receiving it. If you think of contexts as actors, this resembles the "actor" model.
 
-* Safe shared state.
+* Safe shared state. Message sending is great for some types of applications - especially those which involve streams of data, but it's not a great fit for others. A canonical example would be a shared cache of data. This is very hard to model in an efficient way using an actor type model. For use-cases where shared data would be more appropriate, node.x provides some concurrency safe data structures (map, set etc) which can be safely shared between contexts. Node.x only allows immutable objects to be inserted in shared data structures.
 
 
 

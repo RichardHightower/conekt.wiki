@@ -1,12 +1,14 @@
-# Node.x road-map
+# Road-map
 
 It's very hard to know exactly what we're going to be doing too far ahead, but here's a rough road-map. Please note that this is constantly re-factored.
 
 We aim to get a release out every 8 weeks or so. But no guarantees!
 
-## Node.x 0.1
+## node.x 0.1
 
 *Status: released (10 Oct 2011)*
+
+[The first release was called node.x - the name was changed to vert.x shortly after this release]
 
 *Supported languages: Java and Ruby*
 
@@ -27,7 +29,7 @@ parallel or serial asychronous control flows. This will be added to in subsequen
 * Blocking tasks. Wrap legacy blocking tasks in an async API in an event-loop safe way.
 * Redis client. A fully async Redis client.
 
-## Node.x 0.2
+## vert.x 0.2
 
 *Status: Development in progress*
 
@@ -37,11 +39,11 @@ parallel or serial asychronous control flows. This will be added to in subsequen
 * AMQP 0.9.1 client
 * Lightweight web framework, in the style of Sinatra/Express
 
-## Node.x 0.3
+## vert.x 0.3
 
 *Supported languages: Java, Ruby, Groovy, JavaScript*
 
-## Node.x 0.4
+## vert.x 0.4
 
 *Supported languages: Java, Ruby, Groovy, JavaScript, Python*
 

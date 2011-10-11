@@ -4,6 +4,12 @@
 
 vert.x is licensed using the Apache Software License Version 2.0
 
+## Why is it called vert.x?
+
+The polyglot nature of the framework is presented by the .x (i.e. .rb, .groovy, .java, .clj, .js, etc)
+
+It should be pronounced *vertex*
+
 ## Who governs the project?
 
 vert.x is a VMware project. We welcome and encourage contributions from non VMware individuals and corporations, subject to signing the appropriate CLA.

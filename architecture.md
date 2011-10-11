@@ -1,7 +1,7 @@
-# Node.x architecture
+# vert.x architecture
 
-Here's a **very* high level overview of the node.x architecture.
+Here's a **very* high level overview of the vert.x architecture.
 
-Node.x aims to be the polyglot application container of the future. We want people to develop in their favourite programming language.
+vert.x aims to be the polyglot application container of the future. We want people to develop in their favourite programming language.
 
 TODO

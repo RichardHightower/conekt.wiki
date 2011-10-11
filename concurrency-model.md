@@ -10,7 +10,7 @@ However, a serious drawback of the traditional reactor model is your application
 
 vert.x supports multiple event loops per process, so you can scale up with a single OS process to utilise all cores.
 
-Internally vert.x partitions your code into "contexts". These are islands of code which vert.x guarantees will always be executed by the same event loop. This means you can write all your code as single threaded and not have to worry about locking or race conditions. A context usually corresponds to something like a TCP connection.
+Internally vert.x partitions your code into *contexts*. These are islands of code which vert.x guarantees will always be executed by the same event loop. This means you can write all your code as single threaded and not have to worry about locking or race conditions. A context usually corresponds to something like a TCP connection.
 
 With vert.x you get the advantages of not having to worry about concurrency but without the scalability drawbacks of a traditional single reactor model.
 
@@ -20,7 +20,7 @@ For some stateless applications, contexts never need to communicate or share sta
 
 vert.x provides two ways for contexts to share information:
 
-* Message sending. You can send messages in from one context to another in a concurrency safe way. Messages will always be received on the event loop of the context that is receiving it. If you think of contexts as actors, this resembles the "actor" model.
+* Message sending. You can send messages in from one context to another in a concurrency safe way. Messages will always be received on the event loop of the context that is receiving it. If you think of contexts as actors, this resembles the [actor model] (http://en.wikipedia.org/wiki/Actor_model).
 
 * Safe shared state. Message sending is great for some types of applications - especially those which involve streams of data, but it's not a great fit for others. A canonical example would be a shared cache of data. This is very hard to model in an efficient way using an actor type model. For use-cases where shared data would be more appropriate, vert.x provides some concurrency safe data structures (map, set etc) which can be safely shared between contexts. vert.x only allows immutable objects to be inserted in shared data structures.
 

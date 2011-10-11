@@ -1,8 +1,6 @@
 ## Installation
 
-First you will need to obtain a distro. You can either use a binary release or build from source.
-
-Follow the install instructions here
+First you will need to obtain a distro. You can either use a binary release (see the downloads link on the main page) or [build from source] (https://github.com/purplefox/vert.x/wiki/Build-instructions).
 
 ### Pre-requisites
 

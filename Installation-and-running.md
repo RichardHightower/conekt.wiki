@@ -13,11 +13,11 @@ If you're just using the Java API you just need the JDK installed. If you want t
 
 #### Ruby API
 
-If you're using the Ruby API you will also need to install JRuby, version 1.6.4 or later. Make sure the JRuby bin directory is on your PATH
+If you're using the Ruby API you will also need to install JRuby, version 1.6.4 or later. Make sure you set the JRUBY_HOME environment variable to point to the base of your JRuby installation.
 
 #### Groovy API
 
-If you're using the Groovy API you will also need to install Groovy. Make sure the Groovy bin directory is on your PATH.
+TODO
 
 ### To install the distro
 
@@ -25,29 +25,57 @@ Unzip the distro somewhere, e.g. in your home directory
 
 Make sure the bin directory from the distro is on your PATH.
 
-### To run vert.x
+### To run vert.x instances
+
+A vert.x instance is a multi-tenant container which allows multiple instances of multiple applications to be deployed to it. Each application instance is isolated from other running application instances.
+
+To run a vert.x instance 'vertx start'
+
+By default the vert.x instance will listen on port 25571 for requests to deploy/undeploy applications. If you have multiple vert.x instances on a single host you can tell them to listen on different ports by specifying the 'port' flag when starting the instance, e.g. : 'vertx start -port 25580'
+
+### To deploy an application
+
+Once you have a vert.x instance running, you can deploy an application.
 
 #### Java
 
-From anywhere 'vertx-java -cp my_classpath org.foo.MyMainClass'
+A Java application in vert.x is a class which implements the interface 'org.vertx.java.core.app.VertxApp'. VertxApp contains methods start() and stop(). The start() method is called when the application is deployed, and the stop() method is called when the application is undeployed. You should put any application cleanup code in the stop() method.
+
+To deploy your application type 'vertx deploy -main org.foo.MyMainClass -cp my_classpath'
 
 Where org.foo.MyMainClass is a fully qualified class name of your main class.
 
 Where my_classpath is a classpath which allows org.foo.MyMainClass to be located along with any other dependencies of your application
 
-The vertx-java script takes the same params as the 'java' command
+If you want to give your deployed application a name, specify the -name flag, otherwise the system will generate one for you.
+
+If you want to specify how many instances of your application are deployed, use the -instances flag. By default the number of instances will be chosen to match the number of cores on your server.
 
 #### Ruby
 
-From anywhere 'vertx-ruby my_ruby_script.rb'
+A Ruby application in vert.x is a Ruby script. When the application is deployed, the script is run. When the application is undeployed, the top level vertx_stop method is called. You should put any application cleanup in this method.
 
-Where my_ruby_script.rb is the script to execute.
+To deploy your application type 'vertx -ruby deploy -main my_script.rb -cp my_classpath'
 
-vertx-ruby takes the same arguments as the jruby command, so you can pass in -I etc as necessary, if you want to add extra stuff to the LOAD_PATH
+Where my_script.rb is the name of your Ruby script.
+
+Where my_classpath is a classpath which allows my_script.rb to be located along with any other dependencies of your application
 
 #### Groovy
 
 TODO
+
+#### General
+
+If you want to give your deployed application a name, specify the -name flag, otherwise the system will generate one for you.
+
+If you want to specify how many instances of your application are deployed, use the -instances flag. By default the number of instances will be chosen to match the number of cores on your server.
+
+### To undeploy an application
+
+'vertx undeploy -name app_name'
+
+Where app_name is the name you used when deploying the application.
 
 ## Examples
 

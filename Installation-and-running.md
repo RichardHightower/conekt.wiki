@@ -31,7 +31,13 @@ A vert.x instance is a multi-tenant container which allows multiple instances of
 
 To run a vert.x instance 'vertx start'
 
-By default the vert.x instance will listen on port 25571 for requests to deploy/undeploy applications. If you have multiple vert.x instances on a single host you can tell them to listen on different ports by specifying the 'port' flag when starting the instance, e.g. : 'vertx start -port 25580'
+By default the vert.x instance will listen on port 25571 for requests to deploy/undeploy applications.
+
+If you have multiple vert.x instances on a single host you can tell them to listen on different ports by specifying the 'port' flag when starting the instance, e.g. : 'vertx start -port 25580'
+
+Multiple vert.x instances can also be run in clustered mode. This enables them to form a global event bus. To start a vert.x instance in clustered mode type 'vertx start -cluster'.
+
+By default, clustered vert.x instances will listen on port 25500 for cluster connections from other nodes. If you want to run multiple clustered vert.x instances on a single host you can change this port by specifying the 'cluster-port' flag when starting the instance, e.g. : 'vertx start -cluster -cluster-port 25501'.
 
 ### To deploy an application
 

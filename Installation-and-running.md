@@ -25,9 +25,15 @@ Unzip the distro somewhere, e.g. in your home directory
 
 Make sure the bin directory from the distro is on your PATH.
 
-### To run vert.x instances
+### To run a single application in its own vert.x instance
 
-A vert.x instance is a multi-tenant container which allows multiple instances of multiple applications to be deployed to it. Each application instance is isolated from other running application instances.
+'vertx run ' with same parameters as the 'vertx deploy' command (see below).
+
+TODO rewrite this section
+
+### To run vert.x in server mode
+
+A vert.x server instance is a multi-tenant container which allows multiple instances of multiple applications to be deployed to it. Each application instance is isolated from other running application instances.
 
 To run a vert.x instance 'vertx start'
 
@@ -39,7 +45,7 @@ Multiple vert.x instances can also be run in clustered mode. This enables them t
 
 By default, clustered vert.x instances will listen on port 25500 for cluster connections from other nodes. If you want to run multiple clustered vert.x instances on a single host you can change this port by specifying the 'cluster-port' flag when starting the instance, e.g. : 'vertx start -cluster -cluster-port 25501'.
 
-### To deploy an application
+### To deploy an application to vert.x server instance
 
 Once you have a vert.x instance running, you can deploy an application.
 

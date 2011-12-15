@@ -82,71 +82,55 @@ Path where to find the classes/scripts that make up the application. The path ca
 
 The number of instances of the application to start. By default vert.x will instantiate a number of application instances equal to the number of cores on the server, all running in the same vert.x instance. Each vert.x instance always runs with the same event loop, so this is how you scale a vert.x application across multiple cores.
 
+## To run vert.x in server mode
 
+Alternatively vert.x can be run in 'server mode'.
 
+A vert.x server instance is a multi-tenant container which allows multiple instances of multiple applications to be deployed to it. Each application instance runs in its own classloader so is isolated from other running application instances.
 
+To run a vert.x server use the command: 'vertx start'
 
-TODO rewrite this section
+To stop a vert.x server use the command: 'vertx stop'
 
-### To run vert.x in server mode
-
-A vert.x server instance is a multi-tenant container which allows multiple instances of multiple applications to be deployed to it. Each application instance is isolated from other running application instances.
-
-To run a vert.x instance 'vertx start'
-
-By default the vert.x instance will listen on port 25571 for requests to deploy/undeploy applications.
+By default the vert.x server will listen on port 25571 for requests to deploy/undeploy applications.
 
 If you have multiple vert.x instances on a single host you can tell them to listen on different ports by specifying the 'port' flag when starting the instance, e.g. : 'vertx start -port 25580'
 
-Multiple vert.x instances can also be run in clustered mode. This enables them to form a global event bus. To start a vert.x instance in clustered mode type 'vertx start -cluster'.
+If you want to stop a specific vert.x server instance you can also specify the -port option when stopping it.
+
+### Deploying and undeploying application to a vert.x server
+
+To deploy an application to a running vert.x server instance you use the command:
+
+'vertx deploy'
+
+This takes the exact same parameters as the 'vertx run' command with the same semantics, and it adds the following parameters:
+
+-name <name> (optional parameter)
+
+You can give the deployed application a name. This is used to reference the application if you subsequently need to undeploy it. If you omit this parameter a name will be auto-generated.
+
+-port <port> (optional parameter)
+
+This is used to specify which local vert.x server instance you wish to deploy to (if you have more than one). Default is 12571. 
+
+vert.x applications can only currently be deployed to servers running on the same physical machine.
+
+To undeploy a running vert.x application you use the command:
+
+'vertx undeploy -name <name>' Where name is the name of the application you want to deploy.
+
+## Running vert.x in clustered mode
+
+Both vert.x server instances and applications running in their own vert.x instances can also be run in clustered mode.
+
+This is done by adding the parameter '-cluster' to the 'vertx start' or 'vertx run' command.
+
+Running vert.x in clustered mode enables the vert.x nodes to form a global event bus. 
 
 By default, clustered vert.x instances will listen on port 25500 for cluster connections from other nodes. If you want to run multiple clustered vert.x instances on a single host you can change this port by specifying the 'cluster-port' flag when starting the instance, e.g. : 'vertx start -cluster -cluster-port 25501'.
 
-### To deploy an application to vert.x server instance
-
-Once you have a vert.x instance running, you can deploy an application.
-
-#### Java
-
-A Java application in vert.x is a class which implements the interface 'org.vertx.java.core.app.VertxApp'. VertxApp contains methods start() and stop(). The start() method is called when the application is deployed, and the stop() method is called when the application is undeployed. You should put any application cleanup code in the stop() method.
-
-To deploy your application type 'vertx deploy -main org.foo.MyMainClass -cp my_classpath'
-
-Where org.foo.MyMainClass is a fully qualified class name of your main class.
-
-Where my_classpath is a classpath which allows org.foo.MyMainClass to be located along with any other dependencies of your application
-
-If you want to give your deployed application a name, specify the -name flag, otherwise the system will generate one for you.
-
-If you want to specify how many instances of your application are deployed, use the -instances flag. By default the number of instances will be chosen to match the number of cores on your server.
-
-#### Ruby
-
-A Ruby application in vert.x is a Ruby script. When the application is deployed, the script is run. When the application is undeployed, the top level vertx_stop method is called. You should put any application cleanup in this method.
-
-To deploy your application type 'vertx -ruby deploy -main my_script.rb -cp my_classpath'
-
-Where my_script.rb is the name of your Ruby script.
-
-Where my_classpath is a classpath which allows my_script.rb to be located along with any other dependencies of your application
-
-#### Groovy
-
-TODO
-
-#### General
-
-If you want to give your deployed application a name, specify the -name flag, otherwise the system will generate one for you.
-
-If you want to specify how many instances of your application are deployed, use the -instances flag. By default the number of instances will be chosen to match the number of cores on your server.
-
-### To undeploy an application
-
-'vertx undeploy -name app_name'
-
-Where app_name is the name you used when deploying the application.
-
-## Examples
+# Running the Examples
 
 ### Java
 
@@ -159,6 +143,14 @@ Then read the README there.
 ### Ruby
 
 Ruby examples are [here] (https://github.com/purplefox/vert.x/tree/master/src/examples/ruby "Ruby examples")
+
+Examples must be run from a distro. First install the distro, then cd to the examples/ruby directory.
+
+Then read the README there.
+
+### Groovy
+
+Groovy examples are [here] (https://github.com/purplefox/vert.x/tree/master/src/examples/groovy "Groovy examples")
 
 Examples must be run from a distro. First install the distro, then cd to the examples/ruby directory.
 

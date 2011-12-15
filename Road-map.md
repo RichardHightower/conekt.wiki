@@ -31,23 +31,19 @@ parallel or serial asychronous control flows. This will be added to in subsequen
 
 ## vert.x 0.2
 
-*Status: Development in progress*
+*Status: released (15 Dec 2011)*
 
-*Supported languages: Java, Ruby, Groovy*
-
-* Module manager, including pull from public repo.
-* AMQP 0.9.1 client
-* Lightweight web framework, in the style of Sinatra/Express
+* Sinatra/Express style resource routing for HTTP requests
+* Support for Hybi-08 WebSockets
+* Distributed event bus, effectively distributed pub/sub network, allowing vert.x applications on different physical nodes to communicate
+* [SockJS](http://sockjs.org) implementation.
+* 'App server mode'. vert.x can now run as a standalone server hosting many different application instances, all isolated in their own classloaders
+* Partial Groovy support
 
 ## vert.x 0.3
 
-*Supported languages: Java, Ruby, Groovy, JavaScript*
-
-## vert.x 0.4
-
-*Supported languages: Java, Ruby, Groovy, JavaScript, Python*
-
-
+* SockJS - event bus bridge. To create a unified client side / server side event bus
+* JavaScript support
 
 
 

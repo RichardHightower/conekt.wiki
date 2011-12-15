@@ -61,12 +61,16 @@ This is done with the command `vertx run`
 
 `vertx run` takes the following parameters:
 
+*
+
 `-java` (if it's a Java application)
 `-ruby` (if it's a Ruby application)
 `-groovy` (if it's a Groovy application)
 `-js` (if it's a JavaScript application)
 
 If no language option is specified, Java will be assumed.
+
+*
 
 `-main <main>` (mandatory parameter)
 
@@ -78,25 +82,27 @@ If the application is Ruby, Groovy or JavaScript, main is the name of the script
 
 Path where to find the classes/scripts that make up the application. The path can have many entries separated by colon ':'. It can also contain entries to specific jars, zips, or other resources required by the application.
 
+*
+
 `-instances <instances>` (optional parameter)
 
 The number of instances of the application to start. By default vert.x will instantiate a number of application instances equal to the number of cores on the server, all running in the same vert.x instance. Each vert.x instance always runs with the same event loop, so this is how you scale a vert.x application across multiple cores.
 
 Here are some examples of `vertx run`
 
-To deploy a Java application:
+To run a Java application:
 
 `vertx run -main org.acme.myapp.MyMain -cp myapp/classes`
 
-To deploy a Ruby application:
+To run a Ruby application:
 
 `vertx run -ruby -main my_app.rb -cp lib`
 
-To deploy a Groovy application:
+To run a Groovy application:
 
 `vertx run -groovy -main MyApp.groovy -cp scripts:jars/some_other_lib.jar`
 
-To deploy a JavaScript application:
+To run a JavaScript application:
 
 `vertx run -js -main myapp.js -cp lib`
 
@@ -142,7 +148,7 @@ This is used to specify which local vert.x server instance you wish to deploy to
 
 For example:
 
-`vertx deploy -name sales_application -port 23457 -ruby -main sales_app.rb -cp some_dir -instance 12`
+`vertx deploy -name sales_application -port 23457 -ruby -main sales_app.rb -cp some_dir -instances 12`
 
 `vertx deploy -groovy -main MyApp.groovy -cp .`
 

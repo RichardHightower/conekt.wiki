@@ -61,16 +61,12 @@ This is done with the command `vertx run`
 
 `vertx run` takes the following parameters:
 
-*
-
 `-java` (if it's a Java application)
 `-ruby` (if it's a Ruby application)
 `-groovy` (if it's a Groovy application)
 `-js` (if it's a JavaScript application)
 
 If no language option is specified, Java will be assumed.
-
-*
 
 `-main <main>` (mandatory parameter)
 
@@ -81,8 +77,6 @@ If the application is Ruby, Groovy or JavaScript, main is the name of the script
 `-cp <classpath/include path>` (mandatory parameter)
 
 Path where to find the classes/scripts that make up the application. The path can have many entries separated by colon ':'. It can also contain entries to specific jars, zips, or other resources required by the application.
-
-*
 
 `-instances <instances>` (optional parameter)
 

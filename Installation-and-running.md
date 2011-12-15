@@ -1,4 +1,4 @@
-## Installation
+# Installation
 
 First you will need to obtain a distro. You can either use a binary release (see the downloads link on the main page) or [build from source] (https://github.com/purplefox/vert.x/wiki/Build-instructions).
 
@@ -25,9 +25,66 @@ Unzip the distro somewhere, e.g. in your home directory
 
 Make sure the bin directory from the distro is on your PATH.
 
-### To run a single application in its own vert.x instance
+# Running stuff
 
-'vertx run ' with same parameters as the 'vertx deploy' command (see below).
+To run do anything with vert.x you use the 'vertx' command. If you've installed vert.x it will be on your PATH.
+
+Type 'vertx' to see the command line options it takes.
+
+## Vert.x applications
+
+First we must talk a little about vert.x applications.
+
+vert.x supports applications written in Java, Ruby and Groovy (JS TODO)
+
+#### Java
+
+A Java application in vert.x is a class which implements the interface 'org.vertx.java.core.app.VertxApp'. VertxApp contains methods start() and stop(). The start() method is called when the application is deployed, and the stop() method is called when the application is undeployed. You should put any application cleanup code in the stop() method.
+
+#### Ruby
+
+A Ruby application in vert.x is simply a Ruby script. When the application is deployed, the script is run. When the application is undeployed, an optional top level method called vertx_stop method is called. You should put any application cleanup in this method.
+
+#### Groovy
+
+TODO
+
+#### JavaScript
+
+TODO
+
+## To run a single application in its own vert.x instance
+
+The easiest way to run a vert.x application is to run an application in its own vert.x instance (its own JVM).
+
+This is done with the command 'vertx run'
+
+'vertx run' takes the following parameters:
+
+-java (if it's a Java application)
+-ruby (if it's a Ruby application)
+-groovy (if it's a Groovy application)
+-js (if it's a JavaScript application)
+
+If no language option is specified, Java will be assumed.
+
+-main <main> (mandatory parameter)
+
+If the application is Java, main is the fully qualified class name of the class that implements VertxApp and will be used to start the application.
+
+If the application is Ruby, Groovy or JavaScript, main is the name of the script that's the entry point to the application.
+
+-cp <classpath/include path> (mandatory parameter)
+
+Path where to find the classes/scripts that make up the application. The path can have many entries separated by colon ':'. It can also contain entries to specific jars, zips, or other resources required by the application.
+
+-instances <instances> (optional parameter)
+
+The number of instances of the application to start. By default vert.x will instantiate a number of application instances equal to the number of cores on the server, all running in the same vert.x instance. Each vert.x instance always runs with the same event loop, so this is how you scale a vert.x application across multiple cores.
+
+
+
+
 
 TODO rewrite this section
 

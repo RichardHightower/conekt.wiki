@@ -12,7 +12,7 @@ It should be pronounced *vertex*
 
 ## What's the project governance?
 
-The project is governed by VMware. We welcome and encourage contributions from non VMware individuals and corporations, subject to signing the CLA. We are currently using the standard SpringSource CLA which you can sign online (https://support.springsource.com/spring_committer_signup) [here].
+The project is governed by VMware. We welcome and encourage contributions from non VMware individuals and corporations, subject to signing the CLA. We are currently using the standard SpringSource CLA which you can [sign online] (https://support.springsource.com/spring_committer_signup).
 
 ## What languages does vert.x support?
 

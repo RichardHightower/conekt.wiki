@@ -2,6 +2,8 @@
 
 First you will need to obtain a distro. You can either use a binary release (see the downloads link on the main page) or [build from source] (https://github.com/purplefox/vert.x/wiki/Build-instructions).
 
+Currently it's recommended you build your own distro from master since things are moving so fast you'll miss out on features / fixes otherwise. This will settle down as the project matures.
+
 ### Pre-requisites
 
 * Operating system: vert.x currently runs on Linux and OSX. If you're on Windows, create a Linux virtual machine using your favourite virtualisation software and use that.

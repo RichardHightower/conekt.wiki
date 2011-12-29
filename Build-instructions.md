@@ -22,6 +22,8 @@ From root directory 'ant'
 
 ### To run tests
 
+(Please make sure you're umask is set to 0022 before running tests)
+
 * To run Java tests: 'ant javatests'
 * To run Ruby tests: 'ant rubytests'
 * To run all tests: 'ant tests'

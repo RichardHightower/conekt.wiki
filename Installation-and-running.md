@@ -1,8 +1,6 @@
 # Installation
 
-First you will need to obtain a distro. You can either use a binary release (see the downloads link on the main page) or [build from source] (https://github.com/purplefox/vert.x/wiki/Build-instructions).
-
-Currently it's recommended you build your own distro from master since things are moving so fast you'll miss out on features / fixes otherwise. This will settle down as the project matures.
+First you will need to obtain a distro. Until we get 1.0 out, to do that you will need to [build from source] (https://github.com/purplefox/vert.x/wiki/Build-instructions).
 
 ### Pre-requisites
 

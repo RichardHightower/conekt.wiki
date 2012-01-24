@@ -2,6 +2,9 @@
 
 How to build vert.x from source.
 
+First clone the repository:
+'git clone git@github.com:purplefox/vert.x.git'
+
 ### Pre-requisites
 
 * Operating system: vert.x currently runs on Linux and OSX. If you're on Windows, create a Linux virtual machine using your favourite virtualisation software and use that.

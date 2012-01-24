@@ -1,3 +1,3 @@
 # Release History
 
-* 0.1 Released on 10 October 2011
+We are working towards a 1.0 alpha release in the first quarter of 2012

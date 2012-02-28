@@ -16,7 +16,7 @@ The project is governed by VMware. We welcome and encourage contributions from n
 
 ## What languages does vert.x support?
 
-vert.x currently supports Java and Ruby. Groovy and JavaScript support is currently in progress. We aim also to support Clojure, Scala and Python going ahead.
+vert.x currently supports JavaScript, Ruby and Java. We aim also to support Groovy, Clojure, Scala and Python going ahead.
 
 ## How can I get involved?
 
@@ -25,6 +25,7 @@ Post a message on the [vert.x Google Group] (http://groups.google.com/group/vert
 ## What version of the JDK is required?
 
 vert.x requires JDK 1.7.0 or later
+
 
 
 

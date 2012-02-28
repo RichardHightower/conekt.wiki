@@ -1,1 +1,0 @@
-[Ruby API] (https://github.com/purplefox/node.x/blob/v0.1/dist-build/node.x-0.1/docs/ruby/api/index.html)

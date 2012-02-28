@@ -10,9 +10,7 @@ First clone the repository:
 * Operating system: vert.x currently runs on Linux and OSX. If you're on Windows, create a Linux virtual machine using your favourite virtualisation software and use that.
 * Apache ant - This is the build tool currently used. Make sure the ant bin directory is on your PATH.
 * JDK, version 1.7.0 or later. You can use OpenJDK or the official Oracle JDK. Make sure the JDK bin directory is on your PATH.
-* JRuby, version 1.6.4 or later. Make sure the JRuby bin directory is on your PATH
 * Yard, for building the Ruby API documentation. To install yard `jruby -S gem install rdiscount` followed by `jruby -S gem install yard`
-* Groovy. Make sure the Groovy bin directory is on your PATH.   
 
 ### To build core
 
@@ -27,12 +25,16 @@ From root directory `ant`
 
 (Please make sure your umask is set to 0022 before running tests)
 
-* To run Java tests: `ant javatests`
-* To run Ruby tests: `ant rubytests`
 * To run all tests: `ant tests`
+
+You will need a MongoDB instance running locally and a mailer (use sendmail) running on localhost:25
+
+* To run a single test: `ant test-one -Dtest.name=<test_name>`
 
 ### To build a distro
 
 From root directory `ant dist`
 
 The distro tar.gz will be created in the `target` directory
+
+Once you have the distro, follow the instructions on the [website](http://purplefox.github.com/vert.x/) for installing it.

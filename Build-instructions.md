@@ -12,9 +12,21 @@ First clone the repository:
 * JDK, version 1.7.0 or later. You can use OpenJDK or the official Oracle JDK. Make sure the JDK bin directory is on your PATH.
 * Yard, for building the Ruby API documentation. To install yard `jruby -S gem install rdiscount` followed by `jruby -S gem install yard`
 
-### To build core
+### To build the core (embeddable) jar
 
-From root directory `ant`
+From root directory `ant jar-core`
+
+### To build the platform jar
+
+From root directory `ant jar-platform`
+
+### To build a full distro
+
+From root directory `ant dist`
+
+The distro tar.gz will be created in the `target` directory
+
+Once you have the distro, follow the instructions on the [website](http://purplefox.github.com/vert.x/) for installing it.
 
 ### To build docs
 
@@ -30,11 +42,3 @@ From root directory `ant`
 You will need a MongoDB instance running locally and a mailer (use sendmail) running on localhost:25
 
 * To run a single test: `ant test-one -Dtest.name=<test_name>`
-
-### To build a distro
-
-From root directory `ant dist`
-
-The distro tar.gz will be created in the `target` directory
-
-Once you have the distro, follow the instructions on the [website](http://purplefox.github.com/vert.x/) for installing it.

@@ -18,6 +18,7 @@
     Read the READMEs there
 * Check the javadoc and yardoc in the distro
 * Upload the distro to github downloads
+* Download the distro, install it and run an example to make sure it has not been corrupted.
 * Merge the new version of the website into `gh-pages` including the new api docs. Each version of the website should have a new ws-verXXXX directory to defeat gh-pages caching (by default github adds a 1 day expiry Cache-Control header)
 * Push the new website
 * Announce on google group and Twitter

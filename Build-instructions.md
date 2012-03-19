@@ -12,7 +12,7 @@ First clone the repository:
 * JDK, version 1.7.0 or later. You can use OpenJDK or the official Oracle JDK. Make sure the JDK bin directory is on your PATH.
 * Jruby is installed and JRUBY_HOME is set.
 * Yard, for building the Ruby API documentation. To install yard `jruby -S gem install rdiscount` followed by `jruby -S gem install yard`.
-* The gem json is installed ('jruby -S gem install json').
+* The gem json is installed (`jruby -S gem install json`).
 
 ### To build the core (embeddable) jar
 

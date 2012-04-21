@@ -10,13 +10,13 @@ The polyglot nature of the framework is presented by the .x (i.e. .rb, .groovy, 
 
 It should be pronounced *vertex*
 
-## What's the project governance?
+## Is a CLA required?
 
-The project is governed by VMware. We welcome and encourage contributions from non VMware individuals and corporations, subject to signing the CLA. We are currently using the standard SpringSource CLA which you can [sign online] (https://support.springsource.com/spring_committer_signup).
+We are currently using the standard SpringSource (since I work for VMware) CLA which you can [sign online] (https://support.springsource.com/spring_committer_signup).
 
 ## What languages does vert.x support?
 
-vert.x currently supports JavaScript, Ruby and Java. We aim also to support Groovy, Clojure, Scala and Python going ahead.
+vert.x currently supports JavaScript, Ruby, Java and Groovy. We aim also to support Clojure, Scala and Python going ahead.
 
 ## How can I get involved?
 

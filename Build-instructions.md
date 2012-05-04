@@ -16,10 +16,10 @@ Then checkout the tag you want (you can list them with `git tag -l`)
 
 ### Pre-requisites
 
-* Operating system: vert.x currently runs on Linux and OSX. If you're on Windows, create a Linux virtual machine using your favourite virtualisation software and use that.
+* Operating system: vert.x currently runs on Linux, OSX and Windows.
 * Apache ant - This is the build tool currently used. Make sure the ant bin directory is on your PATH.
 * JDK, version 1.7.0 or later. You can use OpenJDK or the official Oracle JDK. Make sure the JDK bin directory is on your PATH.
-* Jruby is installed and JRUBY_HOME is set.
+* JRuby is installed and JRUBY_HOME is set. You will need to install the `json` gem: `jruby -S gem install json`.
 * Yard, for building the Ruby API documentation. To install yard `jruby -S gem install rdiscount` followed by `jruby -S gem install yard`.
 * The gem json is installed (`jruby -S gem install json`).
 

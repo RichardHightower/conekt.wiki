@@ -12,7 +12,7 @@
 * Test framework - Arquillian - tim
 * Module packaging
 * Module repository
-* Code reuse via modules
+* Code reuse via modules - tim
 * CommonJS - Nelson
 * Multipart parsing of HTTP uploads
 * Distributed Hash Table (can use hazelcast for this)

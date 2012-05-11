@@ -20,5 +20,5 @@
 * Scala API - pid
 * Clojure API
 * Python API
-* Kotlin support
+* Kotlin API
 * Continuous integration - Cloudbees? Travis?

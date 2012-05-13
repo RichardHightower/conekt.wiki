@@ -16,3 +16,4 @@
 * Gemfire
 * SPDY
 * MQTT
+* HA (e.g. auto-restarting of modules)

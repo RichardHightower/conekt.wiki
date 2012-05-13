@@ -1,4 +1,4 @@
-## Would be cool to have these modules in Vert.x
+## Things to consider for Vert.x
 
 * AMQP
 * Redis

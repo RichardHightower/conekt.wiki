@@ -15,6 +15,7 @@ If you're interested in contributing, please sign the [CLA](https://support.spri
 * Module packaging
 * Module repository
 * Code reuse via modules - tim
+* Investigate fiber/continuations feasibility. Look at JavaFlow/Kilim
 * CommonJS - Nelson
 * Multipart parsing of HTTP uploads
 * Distributed Hash Table (can use hazelcast for this)

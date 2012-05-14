@@ -40,7 +40,7 @@ From root directory `ant dist`
 
 The distro tar.gz will be created in the `target` directory
 
-Once you have the distro, follow the instructions on the [website](http://purplefox.github.com/vert.x/) for installing it.
+Once you have the distro, follow the instructions on the [website](http://vertx.io/) for installing it.
 
 #### To build docs
 

@@ -20,9 +20,7 @@ Then checkout the tag you want (you can list them with `git tag -l`)
 * Apache ant - This is the build tool currently used. Make sure the ant bin directory is on your PATH.
 * JDK, version 1.7.0 or later. You can use OpenJDK or the official Oracle JDK. Make sure the JDK bin directory is on your PATH.
 * JRuby is installed and JRUBY_HOME is set. You will need to install the `json` gem: `jruby -S gem install json`.
-* Yard, for building the Ruby API documentation. To install yard `jruby -S gem install rdiscount` followed by `jruby -S gem install yard`.
-* The gem json is installed (`jruby -S gem install json`).
-
+* Yard, for building the Ruby API documentation. To install yard, it's easiest to install it using MRI (not using jruby) - install ruby and rubygems and then `gem install rdiscount` and `gem install yard`
 
 ### Ant build
 
@@ -56,4 +54,3 @@ Once you have the distro, follow the instructions on the [website](http://vertx.
 You will need a MongoDB instance running locally and a mailer (use sendmail) running on localhost:25
 
 * To run a single test: `ant test-one -Dtest.name=<test_name>`
-

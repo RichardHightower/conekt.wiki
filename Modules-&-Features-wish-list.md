@@ -16,6 +16,7 @@
 * Gemfire
 * SPDY
 * MQTT
+* UDP
 * HA (e.g. auto-restarting of modules)
 * Server-side Templating
 * Testing Framework integration.

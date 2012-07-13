@@ -6,7 +6,7 @@ How to build vert.x from source.
 
 First clone the repository:
 
-`git clone git@github.com:purplefox/vert.x.git`
+`git clone git@github.com:vert-x/vert.x.git`
 
 Then checkout the tag you want (you can list them with `git tag -l`)
 

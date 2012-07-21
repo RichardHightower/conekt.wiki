@@ -17,16 +17,25 @@ Then checkout the tag you want (you can list them with `git tag -l`)
 ### Pre-requisites
 
 * Operating system: vert.x currently runs on Linux, OSX and Windows.
-* Apache ant - This is the build tool currently used. Make sure the ant bin directory is on your PATH.
 * JDK, version 1.7.0 or later. You can use OpenJDK or the official Oracle JDK. Make sure the JDK bin directory is on your PATH.
 * JRuby is installed and JRUBY_HOME is set. You will need to install the `json` gem: `jruby -S gem install json`.
 * Yard, for building the Ruby API documentation. To install yard, it's easiest to install it using MRI (not using jruby) - install ruby and rubygems and then `gem install rdiscount` and `gem install yard`
 
-### Ant build
+### Gradle build
 
-#### To build the core (embeddable) jar
+The build uses Gradle. You don't have to install it (or Groovy), the build script will automatically handle that for you.
 
-From root directory `ant jar-core`
+You use the `mk` script to execute build tasks (or `wmk.bat` on Windows).
+
+For a list of all tasks type `./mk task` (or `wmk.bat task` on Windows).
+
+Here are a few of the more important ones:
+
+#### To build the various jars:
+
+`./mk jar`
+
+The jars will end up in the `build/libs' directory of the relevant sub project (`vertx-core`, `vertx-platform`).
 
 #### To build the platform jar
 

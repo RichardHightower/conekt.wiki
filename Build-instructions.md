@@ -33,33 +33,22 @@ Here are a few of the more important ones:
 
 #### To build the various jars:
 
-`./mk jar`
+`./mk jar` (or `wmk.bat jar`)
 
 The jars will end up in the `build/libs' directory of the relevant sub project (`vertx-core`, `vertx-platform`).
 
-#### To build the platform jar
+#### To build a distribution
 
-From root directory `ant jar-platform`
-
-#### To build a full distro
-
-From root directory `ant dist`
-
-The distro tar.gz will be created in the `target` directory
+`./mk dist` (or `wmk.bat dist`)
 
 Once you have the distro, follow the instructions on the [website](http://vertx.io/) for installing it.
 
-#### To build docs
-
-* To build javadoc: `ant javadoc`
-* To build Ruby yard docs: `ant yardoc`
-
 #### To run tests
 
-(Please make sure your umask is set to 0022 before running tests)
+##### To run all tests
 
-* To run all tests: `ant tests`
+`./mk test` (or `wmk.bat test`)
 
-You will need a MongoDB instance running locally and a mailer (use sendmail) running on localhost:25
+##### To run a single test
 
-* To run a single test: `ant test-one -Dtest.name=<test_name>`
+`./mk test -Dtest.single <test name>` (or `wmk.bat test -Dtest.single <test name`)

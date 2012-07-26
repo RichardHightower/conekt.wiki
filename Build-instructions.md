@@ -16,7 +16,7 @@ Then checkout the tag you want (you can list them with `git tag -l`)
 
 * Operating system: vert.x currently runs on Linux, OSX and Windows.
 * JDK, version 1.7.0 or later. You can use OpenJDK or the official Oracle JDK. Make sure the JDK bin directory is on your PATH.
-* JRuby is installed and JRUBY_HOME is set. You will need to install the `json` gem: `jruby -S gem install json`.
+* JRuby is installed and JRUBY_HOME is set. You will need to install the `json` gem: `jruby -S gem install json`. [Note for OSX users. Best to install JRuby in your home directory. Installing it in a shared directory via a package manager seems to have issues when installing gems]
 * Yard, for building the Ruby API documentation. To install yard, it's easiest to install it using MRI (not using jruby) - install ruby and rubygems and then `gem install rdiscount` and `gem install yard`
 
 ## Gradle build

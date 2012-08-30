@@ -50,4 +50,4 @@ Once you have the distro, follow the instructions on the [website](http://vertx.
 
 #### To run a single test
 
-`./mk test -Dtest.single <test name>` (or `wmk.bat test -Dtest.single <test name`)
+`./mk test -Dtest.single=<test name>` (or `wmk.bat test -Dtest.single=<test name>`)

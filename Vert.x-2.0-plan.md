@@ -1,5 +1,4 @@
 
-#
 # Module System / Class loader changes
 
 ## Classloaders
@@ -137,3 +136,7 @@ For JavaScript there are already solutions such as kaolan's async. We should loo
 For other languages likewise.
 
 But we need a story with some documentation and guidance about what we recommend in this area.
+
+# Shared Data Improvements
+
+Look at extending shared data using distributed map across the cluster

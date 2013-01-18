@@ -1,4 +1,3 @@
-
 # Module System / Class loader changes
 
 ## Classloaders
@@ -81,6 +80,8 @@ III) Running a module
 
 Maven/Gradle tasks for running a module (which call vertx run)
 
+Pid: Gradle work underway at vert-x/gradle-plugin, I will init a vert-x/maven-plugin project as a placeholder, pending activity/contributions.
+
 # Simpler ways to run tests in-container
 
 Pid has some JUnit annotations for Java - this is great.
@@ -97,6 +98,8 @@ III) Deploy to a server?
 IV) Nice management GUI (web based) to do all this.
 
 To do III) and IV) We'll need some kind of daemon running on the production servers (perhaps another Vert.x instance?)
+
+Pid: I propose a management-agent module that listens on event bus for instructions & publishes metrics collected locally.
 
 # Multi-threaded workers
 

@@ -42,9 +42,9 @@
 
 ## Review and improvements to core API including:
 
-### Improvements to HTTP client
-### Flow control on event bus
-### Ability to get client IP address in TCP/HTTP
+* Improvements to HTTP client
+* Flow control on event bus
+* Ability to get client IP address in TCP/HTTP
 
 ## Upgrade to Netty 4
 
@@ -79,13 +79,13 @@ Someone please fill in the blanks here.
 
 Management console allowing user to
 
-## View currently running Vert.x processes
+* View currently running Vert.x processes
 
-## Drill down into them and see various stats
+* Drill down into them and see various stats
 
-## Start/stop servers
+* Start/stop servers
  
-etc
+* etc
 
 # Modules
 

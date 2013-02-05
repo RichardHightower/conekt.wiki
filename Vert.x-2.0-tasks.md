@@ -99,7 +99,7 @@ New or improved modules in time for the Vert.x 2.0 release
 
 ## Node.js compatibility layer - Lance B
 
-## Promises / Deferred API
+## Promises / Deferred API - Daryl
 
    for composing async operations
 

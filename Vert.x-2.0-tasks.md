@@ -128,3 +128,11 @@ New or improved modules in time for the Vert.x 2.0 release
 ## HA support
 
    (Erlang style supervisor model)
+
+# Dual/Triple build
+
+Maven and (possibly) Ant/Ivy build for those who don't get on with Gradle
+
+# Continuous Integration
+
+Cloudbees

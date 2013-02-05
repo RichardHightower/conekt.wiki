@@ -60,3 +60,55 @@ Not being a heavy IDE user (I use it mainly for editing) I'm not really sure wha
    * Run tests in IDE
 
 Someone please fill in the blanks here
+
+# Module Registry site
+
+A web site (written using Vert.x of course) running on, e.g. OpenShift where the Vert.x community can register modules. Other users can then list or search on them and find out the urls of where they live so they can use them.
+
+# Documentation
+
+Review and refactoring of current documentation including rewrite and extension of current modules manual
+
+# Maven/Gradle integration
+
+Again, not being a Maven/Gradle person I'm not 100% sure the purpose of these and how these differ from the roles of IDE plugins.
+
+Someone please fill in the blanks here.
+
+# Management
+
+Management console allowing user to
+
+## View currently running Vert.x processes
+
+## Drill down into them and see various stats
+
+## Start/stop servers
+ 
+etc
+
+# Modules
+
+New or improved modules in time for the Vert.x 2.0 release
+
+## Scala lang module
+
+## Clojure lang module
+
+## DynJS lang module
+
+## Node.js compatibility layer
+
+## Promises / Deferred API
+
+   for composing async operations
+
+## Refactored JDBC module
+
+   as multi-threaded module
+
+## Improved, async, redis module
+
+## HA support
+
+   (Erlang style supervisor model)

@@ -69,13 +69,13 @@ A web site (written using Vert.x of course) running on, e.g. OpenShift where the
 
 Review and refactoring of current documentation including rewrite and extension of current modules manual
 
-# Maven/Gradle integration
+# Maven/Gradle integration - Pid
 
 Again, not being a Maven/Gradle person I'm not 100% sure the purpose of these and how these differ from the roles of IDE plugins.
 
 Someone please fill in the blanks here.
 
-# Management
+# Management - Pid
 
 Management console allowing user to
 
@@ -91,21 +91,21 @@ etc
 
 New or improved modules in time for the Vert.x 2.0 release
 
-## Scala lang module
+## Scala lang module - Pid
 
 ## Clojure lang module
 
-## DynJS lang module
+## DynJS lang module - BMW / Lance B
 
-## Node.js compatibility layer
+## Node.js compatibility layer - Lance B
 
 ## Promises / Deferred API
 
    for composing async operations
 
-## Refactored JDBC module
+## Refactored JDBC module - Tim Y
 
-   as multi-threaded module
+   this can take advantage of the new Multi-threaded modules
 
 ## Improved, async, redis module
 

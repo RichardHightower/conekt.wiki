@@ -87,7 +87,9 @@ Review and refactoring of current documentation including rewrite and extension 
 
 # Maven/Gradle integration - Pid
 
-Again, not being a Maven/Gradle person I'm not 100% sure the purpose of these and how these differ from the roles of IDE plugins.
+- Gradle helps to automate the build (if you would want to use vert.x in a larger project -> automation is trump)
+- It manages the classpaths, dependencies, project structure, integration and unit tests as well as possible deployments (doing this manually doesnt make sense)
+- Additionally it has plugins for IntelliJ that can jumpstart project generation and development in IDEA/Eclipse
 
 Someone please fill in the blanks here.
 

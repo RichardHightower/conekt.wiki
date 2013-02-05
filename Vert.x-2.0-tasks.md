@@ -131,6 +131,8 @@ New or improved modules in time for the Vert.x 2.0 release
 
    (Erlang style supervisor model)
 
+## Express style web framework with templating (?)
+
 # Dual/Triple build
 
 Maven and (possibly) Ant/Ivy build for those who don't get on with Gradle

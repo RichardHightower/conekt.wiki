@@ -1,8 +1,8 @@
 # Vert.x 2.0 Task List
 
-  ## Changes in main project
+## Changes in main project
 
-    ### Module system / Classloader changes
+### Module system / Classloader changes
 
 #### Nested modules
 

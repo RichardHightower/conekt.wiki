@@ -1,6 +1,6 @@
 # Changes in main project
 
-## Module system / Classloader changes
+## Module system / Classloader changes - Tim F
 
 ### Nested modules
 

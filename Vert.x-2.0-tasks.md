@@ -62,7 +62,7 @@
 * Flow control on event bus
 * Ability to get client IP address in TCP/HTTP
 
-## Upgrade to Netty 4
+## Upgrade to Netty 4 - Norman M
 
 ## Extension of SharedData to a cluster
 

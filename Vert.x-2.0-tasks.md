@@ -61,7 +61,7 @@ Not being a heavy IDE user (I use it mainly for editing) I'm not really sure wha
 
 Someone please fill in the blanks here
 
-# Module Registry site
+# Module Registry site - Joern?
 
 A web site (written using Vert.x of course) running on, e.g. OpenShift where the Vert.x community can register modules. Other users can then list or search on them and find out the urls of where they live so they can use them.
 

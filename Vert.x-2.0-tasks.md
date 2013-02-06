@@ -127,6 +127,9 @@ New or improved modules in time for the Vert.x 2.0 release
 
 ## Improved, async, redis module - Paulo Lopes
 
+* 100% async client
+* research https://github.com/spullara/redis-protocol
+
 ## HA support
 
    (Erlang style supervisor model)

@@ -125,7 +125,7 @@ New or improved modules in time for the Vert.x 2.0 release
 
    this can take advantage of the new Multi-threaded modules
 
-## Improved, async, redis module
+## Improved, async, redis module - Paulo Lopes
 
 ## HA support
 

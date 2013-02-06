@@ -2,25 +2,27 @@
 
 ## Module system / Classloader changes - Tim F
 
-### Classloader refactoring
+### Classloader refactoring - DONE
 
 * Each module/verticle type has its own classloader, not a classloader per instance
 * See Vert.x 2.0 plan for more information
 
-### Language modules refactoring
+### Language modules refactoring - DONE
 
 * Move language implementations out of the main project
 
-### Module system refactoring
+### Module system refactoring - DONE
 
 * Vert.x modules can now live in any "Maven-style" repo (e.g. Maven central, SonaType Nexus)
 * Also support the old repo
 * Also support bintray
 * Users can specify list of repos
 
-### Nested modules
+### Nested modules - DONE
 
-### Modules marked as "system"
+### Modules marked as "system" - DONE
+
+### Modules marked as "resident" - DONE
 
 ### Vert.x core versioning
 

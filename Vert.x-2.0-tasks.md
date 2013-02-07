@@ -61,10 +61,10 @@
 ## Review and improvements to core API including:
 
 * Improvements to HTTP client
-* Flow control on event bus
+* Flow control on event bus - Tim F
 * Allow receipt and return of messages of different type on event bus
 * Ability to get client IP address in TCP/HTTP
-* Refactoring of AsyncResult and done handlers
+* Refactoring of AsyncResult and done handlers - Tim F
 
 ## Upgrade to Netty 4 - Norman M
 

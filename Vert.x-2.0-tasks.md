@@ -63,6 +63,7 @@
 * Improvements to HTTP client
 * Flow control on event bus
 * Ability to get client IP address in TCP/HTTP
+* Refactoring of AsyncResult and done handlers
 
 ## Upgrade to Netty 4 - Norman M
 

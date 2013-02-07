@@ -136,6 +136,8 @@ New or improved modules in time for the Vert.x 2.0 release
 * 100% async client
 * research https://github.com/spullara/redis-protocol
 
+## Improved AMQP module
+
 ## HA support
 
    (Erlang style supervisor model)

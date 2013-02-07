@@ -68,6 +68,8 @@
 
 ## Upgrade to Netty 4 - Norman M
 
+## Upgrade SockJS
+
 ## Extension of SharedData to a cluster
 
 # IDE integration

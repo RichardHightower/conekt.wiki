@@ -39,7 +39,7 @@
 
 ### Coffescript compiler - currently creating one instance per verticle
 
-### Multi-threaded verticles
+### Multi-threaded verticles - DONE
 
 ### Repository prefix when deploying or including modules
 

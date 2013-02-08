@@ -68,7 +68,7 @@
 
 ## Upgrade to Netty 4 - Norman M
 
-## Upgrade SockJS - Tim F
+## Upgrade SockJS - Tim F - DONE
 
 ## Extension of SharedData to a cluster
 

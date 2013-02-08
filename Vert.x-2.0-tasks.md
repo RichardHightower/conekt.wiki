@@ -68,7 +68,7 @@
 
 ## Upgrade to Netty 4 - Norman M
 
-## Upgrade SockJS
+## Upgrade SockJS - Tim F
 
 ## Extension of SharedData to a cluster
 
@@ -110,6 +110,8 @@ Management console allowing user to
 * Start/stop servers
  
 * etc
+
+# Spring Integration
 
 # Modules
 

@@ -140,6 +140,8 @@ New or improved modules in time for the Vert.x 2.0 release
 
 ## Improved AMQP module
 
+## Improved, async, MongoDB module
+
 ## HA support
 
    (Erlang style supervisor model)

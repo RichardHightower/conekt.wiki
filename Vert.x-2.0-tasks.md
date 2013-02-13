@@ -41,9 +41,9 @@
 
 ### Multi-threaded verticles - DONE
 
-### Repository prefix when deploying or including modules
+### Repository prefix when deploying or including modules - DONE
 
-###  Run a module as a zip file
+###  Run a module as a zip file - DONE
 
 ### Lang module API docs
 

@@ -121,7 +121,7 @@ New or improved modules in time for the Vert.x 2.0 release
 
 ## Clojure lang module
 
-## DynJS lang module - BMW / Lance B
+## DynJS lang module - BMW / Lance B - DONE
 
 ## Node.js compatibility layer - Lance B
 

@@ -34,7 +34,7 @@ Here are a few of the more important ones:
 
 `./mk jar` (or `wmk.bat jar`)
 
-The jars will end up in the `build/libs' directory of the relevant sub project (`vertx-core`, `vertx-platform`).
+The jars will end up in the `build/libs` directory of the relevant sub project (`vertx-core`, `vertx-platform`).
 
 ### To build a distribution
 

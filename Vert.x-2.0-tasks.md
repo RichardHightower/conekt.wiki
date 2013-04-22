@@ -133,7 +133,7 @@ New or improved modules in time for the Vert.x 2.0 release
 
    this can take advantage of the new Multi-threaded modules
 
-## Improved, async, redis module - Paulo Lopes
+## Improved, async, redis module - Paulo Lopes - DONE
 
 * 100% async client
 * research https://github.com/spullara/redis-protocol

@@ -52,6 +52,6 @@ Once the IDE files have been created you can open the project in your IDE.
 
 # Next steps
 
-Now you've got the project all set-up and running, it's time to explore the project itself.
+Now you've got the project all set-up and running, it's time to [explore the project](https://github.com/vert-x/vert.x/wiki/Vert.x-2.0---Exploring-the-Example-Project) itself.
 
 

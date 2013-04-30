@@ -34,7 +34,7 @@ It's a functioning Maven project which creates a working Vert.x module. So you c
 
     mvn install
 
-This builds, tests and installs the module in your local Maven repository.
+This builds, tests and installs the module in your local Maven repository, where it can be picked up by other Vert.x modules or projects.
 
 # Setup your IDE
 

@@ -31,6 +31,8 @@ Or
 
 Once the IDE files have been created you can open the project in your IDE.
 
+Note: You can run the `idea` or `eclipse` tasks again if you change your project dependencies - in this way the IDE project files will be brought up-to-date.
+
 > "You may have to tell your IDE to use Java source compatibility level of Java 7, as Maven seems to default to Java 5 (!)"
 
 # Next steps

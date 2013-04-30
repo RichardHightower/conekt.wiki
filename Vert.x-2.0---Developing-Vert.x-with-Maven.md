@@ -36,6 +36,8 @@ It's a functioning Maven project which creates a working Vert.x module. So you c
 
 This builds, tests and installs the module in your local Maven repository, where it can be picked up by other Vert.x modules or projects.
 
+# Configuring the project
+
 # Setup your IDE
 
 You can use the `idea` and `eclipse` goals to create IDE projects from your Maven project, for example

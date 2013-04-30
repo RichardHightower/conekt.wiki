@@ -6,7 +6,7 @@ In this HOWTO we'll show you how to develop a Vert.x project using Maven.
 
 Vert.x provides a Maven Archetype that can generate an example Vert.x Maven project for you. You can then edit and adapt that project to develop your Vert.x module.
 
-To generate a project type the following at the command line, in your projects root directory:
+To generate a project type the following at the command line, in your project's root directory:
 
     mvn archetype:generate -Dfilter=io.vertx:
 

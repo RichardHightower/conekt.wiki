@@ -32,7 +32,7 @@ A directory with a name corresponding to `artifactId` will be created for you, w
 
 It's a functioning Maven project which creates a working Vert.x module. So you can do all the normal Maven stuff, for example, try:
 
-   mvn install
+    mvn install
 
 This builds, tests and installs the module in your local Maven repository.
 

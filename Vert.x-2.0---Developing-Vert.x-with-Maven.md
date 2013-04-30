@@ -131,9 +131,17 @@ The class in `src\test\java\com\mycompany\integration\python` is just a stub cla
 
 #### Run tests in your IDE
 
-Open the folder `src\test\java\com\mycompany\integration` in your IDE and right click it and chose to run all tests as JUnit tests (how this is done depends on your IDE). 
+Make sure you've built the module once on the command line using:
 
-# Debug in your IDE
+    mvn package
+
+This is because when running tests, Vert.x looks for the module in the `target/mods` directory so it can run it.
+
+Then just open the folder `src\test\java\com\mycompany\integration` in your IDE and right click it and chose to run all tests as JUnit tests (how this is done depends on your IDE). Or you can select individual test classes.
+
+Now you can change your code and re-run the tests and Vert.x will pick up the changes without you having to do `mvn package` again.
+
+You can set breakpoints in your Java code as normal, and debug into your verticle code.
 
 
 

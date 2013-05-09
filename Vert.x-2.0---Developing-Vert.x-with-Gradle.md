@@ -2,13 +2,15 @@
 
 In this HOWTO we'll show you how to develop a Vert.x project using Gradle.
 
-# Clone the template project
+# Fork and clone the template project
 
 We provide a template Gradle project which you can clone to get you started.
 
 The template project is here: https://github.com/vert-x/vertx-gradle-template
 
-    git clone https://github.com/vert-x/vertx-gradle-template.git my-vertx-module
+Fork it in github, then clone it locally
+
+    git clone https://github.com/<your_user_name>/vertx-gradle-template.git my-vertx-module
 
 Where `my-vertx-module` is the name you want to give your project.
 

@@ -4,7 +4,7 @@ Vert.x now supports this! (Vert.x 2.0 latest master).
 
 To get this just open your Vert.x project in your IDE as normal. Then, in another window run your module using  a command line like:
 
-    vertx runmod com.yourcompany~your-module~1.0-SNAPSHOT -cp <classpath>
+    vertx runmod com.yourcompany~your-module~1.0 -cp <classpath>
 
 Where `<classpath>` is a classpath where it will look for the resources of your project. In the case of a standard Maven project running in IntelliJ IDEA you want to add the `src/main/resources` and `src/test/resources` directories and the `out/production/<intellij_mod_name>` and the `out/test/<intellij_mod_name>` to the classpath.
 

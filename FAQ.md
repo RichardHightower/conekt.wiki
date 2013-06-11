@@ -12,7 +12,7 @@ It should be pronounced *vertex*
 
 ## What languages does vert.x support?
 
-vert.x currently supports JavaScript, Ruby, Java and Groovy. We aim also to support Clojure, Scala and Python going ahead.
+vert.x currently supports JavaScript, Ruby, Java, Groovy and Python. We aim also to support Clojure and Scala going ahead.
 
 ## How can I get involved?
 

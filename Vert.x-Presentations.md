@@ -1,6 +1,6 @@
 ## Here is a list of presentations about Vert.x
 
-* 08/06/12 - [Peter Ledbrook - GR8Conf](http://www.slideshare.net/gr8conf/vertx-introduction)
+* 08/06/12 - Peter Ledbrook - GR8Conf - http://www.slideshare.net/gr8conf/vertx-introduction
 * 09/10/12 - Alvaro Videla - http://www.slideshare.net/old_sound/vertx
 * 01/11/12 - Tim Fox, Devoxx 2012 - http://parleys.com/play/5148922b0364bc17fc56c8c7 
 * 08/11/12 - Stuart Williams WJAX 2012 http://flex.winfxpro.info/download/?noderef=workspace://SpacesStore/6e8574c6-737b-4eb4-a954-f4147acb3668

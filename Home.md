@@ -1,0 +1,1 @@
+Here is a list of [Vert.x Presentations](https://github.com/vert-x/vert.x/wiki/Vert.x-Presentations)

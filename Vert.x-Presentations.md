@@ -9,6 +9,7 @@
 * 14/12/12 - Stuart Williams - Groovy Grails Exchangehttp://www.slideshare.net/pidster/groovy-grails-exchange-2012-vertx-presentation
 * 14/12/12 - Jonas Bondi - http://blog.jonasbandi.net/2012/12/presentation-vertx-asynchrones-event.html
 * 28/03/13 - EclipseCon 2013 Vert.x keynote - http://www.slideshare.net/timfox111/vertx-keynote-for-eclipsecon-2013
+* 25/04/13 - Clebert Suconic & Samuel Tauil - JUDCON Brazil - http://www.slideshare.net/samueltauil/vertx-judcon
 * 24/05/13 - Hitesh Batia - http://www.slideshare.net/Intelligrape/getting-groovierwithvertx-vf22-may-2013
 * 12/06/13 - Red Hat JBoss Keynote from Mark Little - talks about Vert.x and includes live Vert.x demo - http://www.youtube.com/watch?v=mjT-pMCkkTY
 * 04/07/13 - Eberhard Wolff - http://prezi.com/bfusjp5ruxxd/vertx-polyglot-modular-asynchronous/

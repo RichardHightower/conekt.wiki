@@ -9,6 +9,7 @@
 * 21/11/12 - Matt Stine - this ain't your Dad'd node!  - http://www.youtube.com/watch?v=8ClYUo_A3h0
 * 14/12/12 - Stuart Williams - Groovy Grails Exchange http://www.slideshare.net/pidster/groovy-grails-exchange-2012-vertx-presentation
 * 14/12/12 - Jonas Bondi - http://blog.jonasbandi.net/2012/12/presentation-vertx-asynchrones-event.html
+* 28/03/13 - Stuart Williams - Devoxx London - http://www.slideshare.net/pidster/vertx-devoxx-london-2013-17795234
 * 28/03/13 - EclipseCon 2013 Vert.x keynote - http://www.slideshare.net/timfox111/vertx-keynote-for-eclipsecon-2013
 * 25/04/13 - Clebert Suconic & Samuel Tauil - JUDCON Brazil - http://www.slideshare.net/samueltauil/vertx-judcon
 * 13/05/13 - Aurélien Maury @ BreizhCamp - https://speakerdeck.com/amaury/vert-dot-x-cest-bon-pour-dans-ton-corps

@@ -7,7 +7,7 @@
 * 01/11/12 - Tim Fox, Devoxx 2012 - http://parleys.com/play/5148922b0364bc17fc56c8c7 
 * 08/11/12 - Stuart Williams WJAX 2012 http://flex.winfxpro.info/download/?noderef=workspace://SpacesStore/6e8574c6-737b-4eb4-a954-f4147acb3668
 * 21/11/12 - Matt Stine - this ain't your Dad'd node!  - http://www.youtube.com/watch?v=8ClYUo_A3h0
-* 14/12/12 - Stuart Williams - Groovy Grails Exchangehttp://www.slideshare.net/pidster/groovy-grails-exchange-2012-vertx-presentation
+* 14/12/12 - Stuart Williams - Groovy Grails Exchange http://www.slideshare.net/pidster/groovy-grails-exchange-2012-vertx-presentation
 * 14/12/12 - Jonas Bondi - http://blog.jonasbandi.net/2012/12/presentation-vertx-asynchrones-event.html
 * 28/03/13 - EclipseCon 2013 Vert.x keynote - http://www.slideshare.net/timfox111/vertx-keynote-for-eclipsecon-2013
 * 25/04/13 - Clebert Suconic & Samuel Tauil - JUDCON Brazil - http://www.slideshare.net/samueltauil/vertx-judcon

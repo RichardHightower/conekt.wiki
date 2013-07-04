@@ -15,4 +15,5 @@
 * 13/05/13 - Aurélien Maury @ BreizhCamp - https://speakerdeck.com/amaury/vert-dot-x-cest-bon-pour-dans-ton-corps
 * 24/05/13 - Hitesh Batia - http://www.slideshare.net/Intelligrape/getting-groovierwithvertx-vf22-may-2013
 * 12/06/13 - Red Hat JBoss Keynote from Mark Little - talks about Vert.x and includes live Vert.x demo - http://www.youtube.com/watch?v=mjT-pMCkkTY
-* 18/06/13 - Ravi Luthra - Portland JUG http://coding2012.github.io/pjug/* 04/07/13 - Eberhard Wolff - http://prezi.com/bfusjp5ruxxd/vertx-polyglot-modular-asynchronous/
+* 18/06/13 - Ravi Luthra - Portland JUG http://coding2012.github.io/pjug/
+* 04/07/13 - Eberhard Wolff - http://prezi.com/bfusjp5ruxxd/vertx-polyglot-modular-asynchronous/

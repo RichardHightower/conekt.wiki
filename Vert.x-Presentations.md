@@ -1,11 +1,11 @@
 ## Here is a list of presentations about Vert.x
 
+* 01/12/11 - SpringOne keynote 2011 - features Tim Fox - http://www.infoq.com/presentations/SpringOne-2GX-Keynote-Next-Generation-Applications
 * 08/06/12 - Peter Ledbrook - GR8Conf - http://www.slideshare.net/gr8conf/vertx-introduction
 * 09/10/12 - Alvaro Videla - http://www.slideshare.net/old_sound/vertx
 * 01/11/12 - Tim Fox, Devoxx 2012 - http://parleys.com/play/5148922b0364bc17fc56c8c7 
 * 08/11/12 - Stuart Williams WJAX 2012 http://flex.winfxpro.info/download/?noderef=workspace://SpacesStore/6e8574c6-737b-4eb4-a954-f4147acb3668
 * 21/11/12 - Matt Stine - this ain't your Dad'd node!  - http://www.youtube.com/watch?v=8ClYUo_A3h0
-* 01/12/11 - SpringOne keynote 2011 - features Tim Fox - http://www.infoq.com/presentations/SpringOne-2GX-Keynote-Next-Generation-Applications
 * 14/12/12 - Stuart Williams - Groovy Grails Exchangehttp://www.slideshare.net/pidster/groovy-grails-exchange-2012-vertx-presentation
 * 14/12/12 - Jonas Bondi - http://blog.jonasbandi.net/2012/12/presentation-vertx-asynchrones-event.html
 * 28/03/13 - EclipseCon 2013 Vert.x keynote - http://www.slideshare.net/timfox111/vertx-keynote-for-eclipsecon-2013

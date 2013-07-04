@@ -1,6 +1,7 @@
 ## Here is a list of presentations about Vert.x
 
 * 01/12/11 - SpringOne keynote 2011 - features Tim Fox - http://www.infoq.com/presentations/SpringOne-2GX-Keynote-Next-Generation-Applications
+* 24/05/12 - GOTO Conf Amsterdam - Tim Fox - http://gotocon.com/dl/goto-amsterdam-2012/slides/TimFox_VertXPolyglotAsynchronousApplicationDevelopmentForTheModernWeb.pdf
 * 08/06/12 - Peter Ledbrook - GR8Conf - http://www.slideshare.net/gr8conf/vertx-introduction
 * 09/10/12 - Alvaro Videla - http://www.slideshare.net/old_sound/vertx
 * 01/11/12 - Tim Fox, Devoxx 2012 - http://parleys.com/play/5148922b0364bc17fc56c8c7 

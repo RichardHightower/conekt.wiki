@@ -4,6 +4,7 @@
 * 24/05/12 - GOTO Conf Amsterdam - Tim Fox - http://gotocon.com/dl/goto-amsterdam-2012/slides/TimFox_VertXPolyglotAsynchronousApplicationDevelopmentForTheModernWeb.pdf
 * 08/06/12 - Peter Ledbrook - GR8Conf - http://www.slideshare.net/gr8conf/vertx-introduction
 * 09/10/12 - Alvaro Videla - http://www.slideshare.net/old_sound/vertx
+* 26/10/12 - Jason Marah - http://prezi.com/jenln0j_yaix/intro-to-vertx/
 * 01/11/12 - Tim Fox, Devoxx 2012 - http://parleys.com/play/5148922b0364bc17fc56c8c7 
 * 08/11/12 - Stuart Williams WJAX 2012 http://flex.winfxpro.info/download/?noderef=workspace://SpacesStore/6e8574c6-737b-4eb4-a954-f4147acb3668
 * 21/11/12 - Matt Stine - this ain't your Dad's node!  - http://www.youtube.com/watch?v=8ClYUo_A3h0

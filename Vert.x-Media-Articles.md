@@ -24,13 +24,13 @@
 * http://www.jinspired.com/site/category/vertx
 * http://www.infoworld.com/d/open-source-software/who-controls-vertx-red-hat-vmware-or-neither-210549
 * http://developers.slashdot.org/story/13/01/12/1756239/who-controls-vertx-red-hat-vmware-neither
-* http://jagielu.com/2013/02/23/vertx-on-raspberry-pi/
-* http://blog.zenika.com/index.php?post/2013/02/12/Rest-with-Scala-and-Vert.x
 * http://www.infoq.com/news/2013/01/future-of-vertx
 * http://www.infoq.com/news/2013/01/vertx-eclipse
 * http://www.infoq.com/interviews/williams-vertx - 22/01/13
 * http://www.theregister.co.uk/2013/02/08/red_hat_legacy_maker/
 * http://java.dzone.com/articles/fun-scala-and-vertx - 14/02/13
+* http://jagielu.com/2013/02/23/vertx-on-raspberry-pi/
+* http://blog.zenika.com/index.php?post/2013/02/12/Rest-with-Scala-and-Vert.x
 * http://www.cubrid.org/blog/dev-platform/inside-vertx-comparison-with-nodejs/ - 08/04/2013
 * http://www.infoq.com/news/2013/05/high-volume-vertx
 * http://www.cubrid.org/blog/dev-platform/understanding-vertx-architecture-part-2/ 27/05/2013

@@ -1,6 +1,6 @@
-# A non-exhaustive list of articles in the media about Vert.x
+## A non-exhaustive list of articles in the media about Vert.x
 
-### In approximately chronological order
+#### In approximately chronological order
 
 * http://code-2020.org/2012/06/04/episode-3-vert-x-the-node-js-killer/
 * http://siliconangle.com/blog/2013/01/10/vmware-and-red-hat-fight-over-vert-x-during-brief-legal-kerfuffle/

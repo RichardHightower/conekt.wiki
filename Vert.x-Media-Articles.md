@@ -5,7 +5,6 @@
 * http://code-2020.org/2012/06/04/episode-3-vert-x-the-node-js-killer/
 * http://siliconangle.com/blog/2013/01/10/vmware-and-red-hat-fight-over-vert-x-during-brief-legal-kerfuffle/
 * http://ianskerrett.wordpress.com/2013/01/11/why-open-source-governance-matters-vert-x-case-study/
-* http://www.theregister.co.uk/2013/02/08/red_hat_legacy_maker/
 * http://devopsangle.com/2012/05/04/vert-x-brings-node-js-style-development-to-the-java-virtual-machine/
 * http://www.infoq.com/news/2012/05/vertx
 * http://architects.dzone.com/articles/get-know-hash-joins-mariadb - 06/05/2012
@@ -30,6 +29,7 @@
 * http://www.infoq.com/news/2013/01/future-of-vertx
 * http://www.infoq.com/news/2013/01/vertx-eclipse
 * http://www.infoq.com/interviews/williams-vertx - 22/01/13
+* http://www.theregister.co.uk/2013/02/08/red_hat_legacy_maker/
 * http://java.dzone.com/articles/fun-scala-and-vertx - 14/02/13
 * http://www.cubrid.org/blog/dev-platform/inside-vertx-comparison-with-nodejs/ - 08/04/2013
 * http://www.infoq.com/news/2013/05/high-volume-vertx

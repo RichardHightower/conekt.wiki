@@ -2,9 +2,6 @@
 
 #### In approximately chronological order
 
-* http://code-2020.org/2012/06/04/episode-3-vert-x-the-node-js-killer/
-* http://siliconangle.com/blog/2013/01/10/vmware-and-red-hat-fight-over-vert-x-during-brief-legal-kerfuffle/
-* http://ianskerrett.wordpress.com/2013/01/11/why-open-source-governance-matters-vert-x-case-study/
 * http://devopsangle.com/2012/05/04/vert-x-brings-node-js-style-development-to-the-java-virtual-machine/
 * http://www.infoq.com/news/2012/05/vertx
 * http://architects.dzone.com/articles/get-know-hash-joins-mariadb - 06/05/2012
@@ -14,12 +11,15 @@
 * https://www.openshift.com/blogs/vertx-the-nodejs-for-java-in-the-cloud - 23/05/12
 * http://www.cakesolutions.net/teamblogs/2012/05/30/getting-started-with-vert-x/
 * http://www.h-online.com/developer/features/Vert-x-an-asynchronous-event-driven-Java-web-framework-1615383.html
+* http://code-2020.org/2012/06/04/episode-3-vert-x-the-node-js-killer/
 * http://blog.efftinge.de/2012/06/vertx-and-xtend.html
 * http://riaconnection.wordpress.com/2012/08/04/vert-x-io-event-bus-the-quick-intro/
 * http://xhab.blogspot.co.uk/2012/08/vertx-with-java-8-lambda.html
 * http://www.scalabiliti.com/blog/2012/1009event_driven_java_with_vert.x
 * http://css.dzone.com/articles/getting-started-vertx-vertio-%E2%80%93 - 21/11/12
 * http://blog.trifork.com/2012/11/27/basic-axon-framework-sample-using-vert-x-and-angular-js/
+* http://siliconangle.com/blog/2013/01/10/vmware-and-red-hat-fight-over-vert-x-during-brief-legal-kerfuffle/
+* http://ianskerrett.wordpress.com/2013/01/11/why-open-source-governance-matters-vert-x-case-study/
 * http://www.zdnet.com/vmware-and-red-hat-tussle-for-control-of-vert-x-open-source-project-7000009630/
 * http://www.jinspired.com/site/category/vertx
 * http://www.infoworld.com/d/open-source-software/who-controls-vertx-red-hat-vmware-or-neither-210549

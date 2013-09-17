@@ -39,3 +39,5 @@
 * http://www.infoq.com/news/2013/07/tim_fox_vertx_2
 * http://jaxenter.com/asynchronous-jvm-framework-vert-x-2-0-0-finally-arrives-47783.html
 * http://architects.dzone.com/articles/inside-vertx-comparison-nodejs - 04/09/13
+* http://perfectworldprogramming.com/converting-your-vert-x-1-x-module-to-vert-x-2-x/ - 16/09/13
+* http://perfectworldprogramming.com/embed-vert-x-eventbus-into-your-spring-application-with-ease/ - 16/09/13

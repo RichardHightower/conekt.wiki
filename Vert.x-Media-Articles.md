@@ -42,3 +42,4 @@
 * http://perfectworldprogramming.com/converting-your-vert-x-1-x-module-to-vert-x-2-x/ - 16/09/13
 * http://perfectworldprogramming.com/embed-vert-x-eventbus-into-your-spring-application-with-ease/ - 16/09/13
 * http://www.packtpub.com/article/deploying-a-vert-x-application
+* http://www.dzone.com/links/r/how_to_user_vertx_to_make_your_raspberry_pi_talk.html

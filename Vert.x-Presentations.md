@@ -18,3 +18,4 @@
 * 12/06/13 - Red Hat JBoss Keynote from Mark Little - talks about Vert.x and includes live Vert.x demo - http://www.youtube.com/watch?v=mjT-pMCkkTY
 * 18/06/13 - Ravi Luthra - Portland JUG http://coding2012.github.io/pjug/
 * 04/07/13 - Eberhard Wolff - http://prezi.com/bfusjp5ruxxd/vertx-polyglot-modular-asynchronous/
+* 24/10/13 - Bartek Zdanowski - http://www.slideshare.net/zdanek/vertx-jdd13-english

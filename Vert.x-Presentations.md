@@ -19,3 +19,4 @@
 * 18/06/13 - Ravi Luthra - Portland JUG http://coding2012.github.io/pjug/
 * 04/07/13 - Eberhard Wolff - http://prezi.com/bfusjp5ruxxd/vertx-polyglot-modular-asynchronous/
 * 24/10/13 - Bartek Zdanowski - http://www.slideshare.net/zdanek/vertx-jdd13-english
+* 30/10/13 - Norman Maurer - Eclipsecon EU 2013 http://normanmaurer.me/presentations/2013-eclipsecon-eu-vertx/

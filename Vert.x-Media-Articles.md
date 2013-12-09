@@ -43,3 +43,5 @@
 * http://perfectworldprogramming.com/embed-vert-x-eventbus-into-your-spring-application-with-ease/ - 16/09/13
 * http://www.packtpub.com/article/deploying-a-vert-x-application
 * http://www.dzone.com/links/r/how_to_user_vertx_to_make_your_raspberry_pi_talk.html
+* http://www.youtube.com/watch?v=RcndUzSMRVA - Tim Fox interview at JAX London 2013
+* http://www.jclarity.com/2013/12/04/stalwarts-in-tech-an-interview-with-tim-fox-why-vert-is-better-than-nodejs/ - Tim Fox interviewed by JClarity

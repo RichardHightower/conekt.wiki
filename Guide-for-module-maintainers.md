@@ -52,6 +52,10 @@ Official modules should have a continuous build in Cloudbees https://vertx.ci.cl
 
 It's the responsibility of the module maintainer to manage this build and respond to any failures if they occur.
 
+# Answer relevant questions on the Vert.x google group
+
+It's the responsibility of the maintainer to answer any questions on the Google Group related to their module.
+
 
 
 

@@ -1,7 +1,7 @@
 # Current maintainers
 
-* mod-lang-jruby       - Tim
-* mod-lang-groovy      - Tim
+* mod-lang-jruby       - Paolo Marino
+* mod-lang-groovy      - Horacio
 * mod-lang-jython      - Jordan
 * mod-lang-js          - Lance
 * mod-lang-rhino       - Lance
@@ -55,7 +55,6 @@ It's the responsibility of the module maintainer to manage this build and respon
 # Answer relevant questions on the Vert.x google group
 
 It's the responsibility of the maintainer to answer any questions on the Google Group related to their module.
-
 
 
 

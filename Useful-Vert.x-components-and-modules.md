@@ -1,3 +1,5 @@
+If you're thinking of creating an application using Vert.x, here's a list of useful Vert.x modules, and other components that you might be able to use:
+
 # Testing
 
 * org.mock-server~mockserver-vertx http://www.mock-server.com/ - MockServer is an API to enable the easy mocking of any system you integrate with via HTTP or HTTPS (i.e. services, web sites, etc). There are currently specific clients written in Java and JavaScript although any language that can send JSON via HTTP can easily use the MockServer API.

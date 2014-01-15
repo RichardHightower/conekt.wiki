@@ -45,6 +45,7 @@ If you're thinking of creating an application using Vert.x, here's a list of use
 
 * mohlemeyer~a-mailer - https://github.com/mohlemeyer/a-mailer - Vert.x module to send email messages via SMTP fully asynchronously.
 * io.vertx~mod-mailer - https://github.com/vert-x/mod-mailer - This module allows emails to be sent via SMTP. Uses blocking JavaMail API.
+* Vert.x IMAP client - https://github.com/karanth/vertx-imap
 
 # Event processing
 

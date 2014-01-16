@@ -132,6 +132,8 @@ org.crashub~vertx.shell - https://github.com/crashub/mod-shell - The module mod-
 * Heroku - https://github.com/tomaslin/heroku-buildpack-vertx-jdk7
 * CloudFoundry - https://github.com/cloudfoundry-samples/vertx-vtoons/
 
+* Cloudify http://rantav.github.io/cloudify-widget-pages/vertx.html
+
 # Mobile clients
 
 * https://github.com/goodow/realtime-channel - IoS Vert.x event bus client

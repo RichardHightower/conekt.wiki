@@ -24,6 +24,7 @@ If you're thinking of creating an application using Vert.x, here's a list of use
 
 * ashertarno~vertx-memcached - https://github.com/ashertarno/vertx-memcached - This module provides a Vert.x client for cache/storage servers, implementing memcached protocol. 
 
+* com.kennethjorgensen.vertx~vertx-mod-riak-persistor -https://bitbucket.org/kennethjor/vertx-mod-riak-persistor - This module provides a vert.x client for riak.
 
 
 # Messaging

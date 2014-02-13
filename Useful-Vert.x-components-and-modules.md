@@ -82,6 +82,9 @@ If you're thinking of creating an application using Vert.x, here's a list of use
 
 * Kotlin - https://github.com/zhaopuming/kert.x
 
+* TypeScript definition files for Vert.x APIs https://github.com/frankwallis/vertx-typescript
+
+
 # Build tool integration
 
 * Maven. https://github.com/vert-x/vertx-maven - Maven archetype and plugin for Vert.x

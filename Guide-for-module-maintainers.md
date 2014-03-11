@@ -15,7 +15,7 @@
 * mod-work-queue       - Tim
 * mod-web-server       - Tim 
 * mod-mailer           - Tim
-* mod-mongo-persistor  - Tim
+* mod-mongo-persistor  - Martijn and John from JClarity
 * mod-redis            - Paulo
 
 # Handle GitHub issues

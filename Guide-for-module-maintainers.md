@@ -13,7 +13,7 @@
 * mod-mysql-postgresql - Joern
 * mod-auth-mgr         - Tim
 * mod-work-queue       - Tim
-* mod-web-server       - Tim 
+* mod-web-server       - Norman
 * mod-mailer           - Tim
 * mod-mongo-persistor  - Martijn and John from JClarity
 * mod-redis            - Paulo

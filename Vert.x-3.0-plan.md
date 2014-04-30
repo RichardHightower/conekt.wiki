@@ -46,7 +46,7 @@ Event bus should have built in flow control (like using ReadStream and WriteStre
 
 ## Reactive streams support
 
-[Support reactive streams API](http://www.reactive-streams.org/) (also related to event bus flow control)
+Support [reactive streams API](http://www.reactive-streams.org/) (also related to event bus flow control)
 
 ## Disallow Vert.x API to be used from wrong thread
 

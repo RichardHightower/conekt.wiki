@@ -18,6 +18,13 @@ This tool will enable us to write templates that:
 * Possibly generate client side APIs for our server side APIs, e.g. generating vertxbus.js instead of manually keeping it up to date.
 * Possibly generating proxies for various modules (e.g. Database persistor)
 
+## Refactor main project to use Maven
+
+Structure project as parent project with multiple child projects. We can split what is now all Vert.x core into multiple sub projects, and produce different jars from them.
+
+A lot of what is now separate modules can then move in as child projects too.
+
+
 # Other tasks (once groundwork is complete)
 
 ## Simplify cluster configuration
@@ -77,6 +84,8 @@ Provide API and UI to manage servers farm including
 
 Better, more easily configurable SSL API, allowing cipher suites to be specified
 
+## Improved, refactored JSON AIP
+
 ## Distributed Map
 
 New APIs for distributed map functionality
@@ -84,12 +93,6 @@ New APIs for distributed map functionality
 ## Refactor tests
 
 Custom test framework is probably unnecessary - all tests can run embedded. But we need a better way of running async tests than the current Junit API.
-
-## Refactor main project to use Maven
-
-Structure project as parent project with multiple child projects. We can split what is now all Vert.x core into multiple sub projects, and produce different jars from them.
-
-A lot of what is now separate modules can then move in as child projects too.
 
 ## New Maven archetype
 

@@ -1,4 +1,4 @@
-# This page lists proposed API improvements for Vert.x 3.0
+This page lists proposed API improvements for Vert.x 3.0
 
 ## Use of builder classes
 

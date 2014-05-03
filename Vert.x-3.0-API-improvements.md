@@ -40,6 +40,14 @@ e.g.
     Registration reg = eventBus.registerHandler("foo", handler);
     reg.unregister(); // To unregister
 
+## Event bus serialization
+
+Allow custom serializers to be specified at the event bus?
+
+## Event bus message meta data
+
+Allow meta data (headers) to be specified on messages
+
 ## HttpClient improvements
 
 * HttpClient instances should not be tied to a specific host/port

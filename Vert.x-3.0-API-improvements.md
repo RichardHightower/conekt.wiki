@@ -1,5 +1,20 @@
 This page lists proposed API improvements for Vert.x 3.0
 
+## Remove the Platform API
+
+* Remove the Container and PlatformManager APIs
+* Migrate the deployVerticle functionality to the Vertx class
+
+## Isolate verticles via groups
+
+Allow to create isolation groups, e.g.
+
+IsolationGroup group = vertx.getIsolationGroup("somename");
+
+vertx.deployVerticle(verticleClassName, group);
+
+group would be optional
+
 ## Use of builder classes
 
 Use Builder classes for configuring NetClient, NetServer, HttpServer and HttpClient, this allows the actual Server/Client classes to be immutable:

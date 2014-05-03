@@ -9,9 +9,9 @@ This page lists proposed API improvements for Vert.x 3.0
 
 Allow to create isolation groups, e.g.
 
-IsolationGroup group = vertx.getIsolationGroup("somename");
+    IsolationGroup group = vertx.getIsolationGroup("somename");
 
-vertx.deployVerticle(verticleClassName, group);
+    vertx.deployVerticle(verticleClassName, group);
 
 group would be optional
 

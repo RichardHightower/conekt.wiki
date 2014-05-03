@@ -7,3 +7,5 @@ Here is a list of [Useful Vert.x components and modules](https://github.com/ecli
 [Guide for module maintainers] (https://github.com/eclipse/vert.x/wiki/Guide-for-module-maintainers)
 
 [Vert.x 3.0 Plan] (https://github.com/eclipse/vert.x/wiki/Vert.x-3.0-plan)
+
+[Vert.x 3.0 API changes] (https://github.com/eclipse/vert.x/wiki/Vert.x-3.0-API-improvements)

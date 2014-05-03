@@ -31,7 +31,7 @@ e.g.
 
     server.listen("foo.com", 1234);
 
-# Improved registration API for event bus
+## Improved registration API for event bus
 
 EventBus registerHandler methods should return a registration so users don't have to maintain references to both the address and the handler in order to unregister
 
@@ -40,9 +40,9 @@ e.g.
     Registration reg = eventBus.registerHandler("foo", handler);
     reg.unregister(); // To unregister
 
-# HttpClient improvements
+## HttpClient improvements
 
 * HttpClient instances should not be tied to a specific host/port
 * Lose exceptionHandler - instead exceptions should always be reported via an Handler<AsyncResult> or HttpClientRequest.exceptionHandler
 
-# Json API improvements
+## JSON API improvements

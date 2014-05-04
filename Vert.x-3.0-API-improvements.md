@@ -54,3 +54,9 @@ Allow meta data (headers) to be specified on messages
 * Lose exceptionHandler - instead exceptions should always be reported via an Handler<AsyncResult> or HttpClientRequest.exceptionHandler
 
 ## JSON API improvements
+
+## Buffer / Netty related changes
+
+* Expose a flush() method on NetSocket and allow the socket not to flush each time
+* Provide a slice() method on Buffer
+* Allow thread pools to be exposed so that driver writers can reuse them

@@ -106,6 +106,8 @@ New, vastly simplified Gradle template
 
 What are now official modules (and some non official ones), and some don't exist yet, should exist as sub projects under the main project too. We should allow users to build a full, useful stack using these official verticles. These should include:
 
+Priority 1:
+
 * MongoDB
 * JDBC
 * Postgres/MySQL
@@ -116,13 +118,16 @@ What are now official modules (and some non official ones), and some don't exist
 * Email (SMTP + IMAP)
 * Work queues
 * Auth
+* Templating?
 
-Maybe others including
+Priority 2
 
 * REST?
 * MQTT
 * CoAP
 * Push notifications
+* Twitter
+* Facebook
 
 ## Provide a set of blueprints (i.e. example apps) for how to create different types of apps using Vert.x, including
 

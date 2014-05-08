@@ -90,6 +90,14 @@ Better, more easily configurable SSL API, allowing cipher suites to be specified
 
 New APIs for distributed map functionality
 
+## Expose simple wire protocol for event bus
+
+To allow clients written in other languages (e.g. C++) to communicate.
+
+It is currently possible to do this using websockets and the SockJS bridge, but this could be made simpler
+
+## Android and IoS native Vert.x event bus clients
+
 ## Refactor tests
 
 Custom test framework is probably unnecessary - all tests can run embedded. But we need a better way of running async tests than the current Junit API.

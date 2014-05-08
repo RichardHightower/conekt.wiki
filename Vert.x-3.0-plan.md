@@ -118,8 +118,7 @@ Priority 1:
 * Email (SMTP + IMAP)
 * Work queues
 * Auth
-* Templating?
-* Yoke??
+* Templating? Or just standardise on use of Yoke?
 
 Priority 2
 

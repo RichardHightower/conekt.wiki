@@ -149,3 +149,7 @@ etc
 ## Refactor docs
 
 ## Refactor examples
+
+## Migration guide
+
+From Vert.x 2.x to 3.0

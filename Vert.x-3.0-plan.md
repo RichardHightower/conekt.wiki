@@ -98,6 +98,12 @@ It is currently possible to do this using websockets and the SockJS bridge, but 
 
 ## Android and IoS native Vert.x event bus clients
 
+## Add OSGI meta data
+
+Add OSGI meta-data to the manifest of Vert.x jars and any jars created by standard Vert.x projects.
+
+This allows them to be used in something like Karaf, so we can set that up to watch Maven local and respond to redeployment of new jars.
+
 ## Refactor tests
 
 Custom test framework is probably unnecessary - all tests can run embedded. But we need a better way of running async tests than the current Junit API.

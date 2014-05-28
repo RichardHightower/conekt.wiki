@@ -159,3 +159,11 @@ etc
 ## Migration guide
 
 From Vert.x 2.x to 3.0
+
+## Clustering / Network trouble shooting guide
+
+For people having trouble getting clustering to work, including
+
+* Configuring cluster.xml (tcp and udp)
+* cluster-host and cluster-port
+* firewalls

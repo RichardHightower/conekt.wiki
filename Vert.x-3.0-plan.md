@@ -167,3 +167,12 @@ For people having trouble getting clustering to work, including
 * Configuring cluster.xml (tcp and udp)
 * cluster-host and cluster-port
 * firewalls
+
+## Code coverage
+
+Do a gap analysis of tests.
+Run code coverage reports and make sure everything is tested.
+
+## Run findbugs
+
+And correct accordingly

@@ -48,7 +48,7 @@ Allow custom serializers to be specified at the event bus?
 
 Allow meta data (headers) to be specified on messages
 
-## HttpClient improvements
+## HttpClient improvements - TIM
 
 * HttpClient instances should not be tied to a specific host/port
 * Lose exceptionHandler - instead exceptions should always be reported via an Handler<AsyncResult> or HttpClientRequest.exceptionHandler
@@ -60,3 +60,7 @@ Allow meta data (headers) to be specified on messages
 * Expose a flush() method on NetSocket and allow the socket not to flush each time
 * Provide a slice() method on Buffer
 * Allow thread pools to be exposed so that driver writers can reuse them
+
+## Remove system properties
+
+And allow everything to be configured explicitly

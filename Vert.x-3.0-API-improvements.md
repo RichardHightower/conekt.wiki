@@ -1,11 +1,11 @@
 This page lists proposed API improvements for Vert.x 3.0
 
-## Remove the Platform API
+## Remove the Platform API - DONE
 
 * Remove the Container and PlatformManager APIs
 * Migrate the deployVerticle functionality to the Vertx class
 
-## Isolate verticles via groups
+## Isolate verticles via groups - DONE
 
 Allow to create isolation groups, e.g.
 
@@ -31,7 +31,7 @@ e.g.
 
     server.listen("foo.com", 1234);
 
-## Improved registration API for event bus
+## Improved registration API for event bus - NICK
 
 EventBus registerHandler methods should return a registration so users don't have to maintain references to both the address and the handler in order to unregister
 
@@ -40,7 +40,7 @@ e.g.
     Registration reg = eventBus.registerHandler("foo", handler);
     reg.unregister(); // To unregister
 
-## Event bus serialization
+## Event bus serialization - NICK
 
 Allow custom serializers to be specified at the event bus?
 

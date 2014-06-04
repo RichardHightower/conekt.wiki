@@ -15,7 +15,7 @@ Allow to create isolation groups, e.g.
 
 group would be optional
 
-## Use of builder classes
+## Use of builder classes - TIM
 
 Use Builder classes for configuring NetClient, NetServer, HttpServer and HttpClient, this allows the actual Server/Client classes to be immutable:
 

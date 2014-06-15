@@ -64,3 +64,8 @@ Allow meta data (headers) to be specified on messages
 ## Remove system properties
 
 And allow everything to be configured explicitly
+
+## SSL configuration improvements
+
+Allow to specify cipher suites.
+Let certificates be specified as strings as well as Java key stores.

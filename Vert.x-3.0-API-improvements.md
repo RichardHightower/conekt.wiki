@@ -15,7 +15,7 @@ Allow to create isolation groups, e.g.
 
 group would be optional
 
-## Use of builder classes - TIM
+## Use of builder classes - TIM - DONE
 
 Use Builder classes for configuring NetClient, NetServer, HttpServer and HttpClient, this allows the actual Server/Client classes to be immutable:
 
@@ -48,10 +48,10 @@ Allow custom serializers to be specified at the event bus?
 
 Allow meta data (headers) to be specified on messages
 
-## HttpClient improvements - TIM
+## HttpClient improvements - TIM - DONE
 
 * HttpClient instances should not be tied to a specific host/port
-* Lose exceptionHandler - instead exceptions should always be reported via an Handler<AsyncResult> or HttpClientRequest.exceptionHandler
+
 
 ## JSON API improvements
 
@@ -61,11 +61,11 @@ Allow meta data (headers) to be specified on messages
 * Provide a slice() method on Buffer
 * Allow thread pools to be exposed so that driver writers can reuse them
 
-## Remove system properties
+## Remove system properties - TIM - DONE
 
 And allow everything to be configured explicitly
 
 ## SSL configuration improvements
 
-Allow to specify cipher suites.
-Let certificates be specified as strings as well as Java key stores.
+Allow to specify cipher suites. - Tim - DONE
+Let certificates be specified as strings as well as Java key stores. - Julien

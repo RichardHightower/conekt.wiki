@@ -18,5 +18,11 @@
 * 12/06/13 - Red Hat JBoss Keynote from Mark Little - talks about Vert.x and includes live Vert.x demo - http://www.youtube.com/watch?v=mjT-pMCkkTY
 * 18/06/13 - Ravi Luthra - Portland JUG http://coding2012.github.io/pjug/
 * 04/07/13 - Eberhard Wolff - http://prezi.com/bfusjp5ruxxd/vertx-polyglot-modular-asynchronous/
+* 13/10/13 - Tim Fox - JAX London - https://www.youtube.com/watch?v=3hv4QD5ZvKE
 * 24/10/13 - Bartek Zdanowski - http://www.slideshare.net/zdanek/vertx-jdd13-english
 * 30/10/13 - Norman Maurer - Eclipsecon EU 2013 http://normanmaurer.me/presentations/2013-eclipsecon-eu-vertx/
+* 13/11/13 - Tim Fox - Devoxx Be - https://www.voxxed.com/blog/presentation/introducing-vert-x-2-0-taking-polyglot-application-development-to-the-next-level/
+* 10/08/14 - Tim Fox - QCon London - http://www.infoq.com/presentations/performance-reactive-vertx
+* 26/10/14 - Tim Fox - JavaOne - https://www.youtube.com/watch?v=AhePaf7a6pY
+* 06/11/14 - Tim Fox - GOTO Berlin - https://www.youtube.com/watch?v=EMtoN9wFEOU
+* 23/11/14 - Tim Fox - Philly ETE - http://www.infoq.com/presentations/reactive-apps-vertx

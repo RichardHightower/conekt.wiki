@@ -22,6 +22,8 @@
 * 24/10/13 - Bartek Zdanowski - http://www.slideshare.net/zdanek/vertx-jdd13-english
 * 30/10/13 - Norman Maurer - Eclipsecon EU 2013 http://normanmaurer.me/presentations/2013-eclipsecon-eu-vertx/
 * 13/11/13 - Tim Fox - Devoxx Be - https://www.voxxed.com/blog/presentation/introducing-vert-x-2-0-taking-polyglot-application-development-to-the-next-level/
+* 14/05/14 - Tim Fox - JAX Innovation Award 2014 Acceptance speech - https://www.youtube.com/watch?v=gICfDt28CUE
+* 15/05/14 - Tim Fox - Geecon - https://vimeo.com/100211161
 * 10/08/14 - Tim Fox - QCon London - http://www.infoq.com/presentations/performance-reactive-vertx
 * 26/10/14 - Tim Fox - JavaOne - https://www.youtube.com/watch?v=AhePaf7a6pY
 * 06/11/14 - Tim Fox - GOTO Berlin - https://www.youtube.com/watch?v=EMtoN9wFEOU

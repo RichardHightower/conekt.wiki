@@ -56,7 +56,6 @@ You have
 ```java
     private Handler<Buffer> dataHandler;
     private Handler<Void> endHandler;
-    private Handler<Void> drainHandler;
 
 ...
 public abstract class ConnectionBase { //base class
@@ -65,3 +64,6 @@ public abstract class ConnectionBase { //base class
 ```
 
 I am thinking about making using a stream of some sort. Perhaps Reakt. :)
+```java
+Stream<Buffer> stream;
+```

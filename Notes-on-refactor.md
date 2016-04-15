@@ -61,6 +61,7 @@ You have
 public abstract class ConnectionBase { //base class
 ...
     protected Handler<Throwable> exceptionHandler;
+    protected Handler<Void> closeHandler;
 ```
 
 I am thinking about making using a stream of some sort. Perhaps Reakt. :)
